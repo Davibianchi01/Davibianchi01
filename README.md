@@ -9,11 +9,3 @@ Sou o Davi Bianchi Ayres, tenho 20 anos e sou natural do Rio de Janeiro. Atualme
 )](https://www.instagram.com/davi_bianchiayres/)
 
 ---
-
-<h3 align=>📊 Minhas estatísticas</h3>
-<p align=>
-  <img 
-    height="160" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davibianchi01&theme=tokyonight&layout=compact&custom_title=Linguagens&langs_count=9" 
-  />
-</p>
